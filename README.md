@@ -1,5 +1,9 @@
 # حساب القهوة — Sakary Café (MERN)
 
+![sakary_cafe cover](docs/cover.png)
+
+**Live:** https://sakary-cafe.vercel.app · Café tables, orders and shifts, Arabic-first and mobile-first.
+
 تطبيق إدارة طاولات وطلبات الكافيه. مبني على MERN Stack مع واجهة عربية (RTL) و Mobile-first.
 
 - **Frontend:** React + Vite + Tailwind CSS
